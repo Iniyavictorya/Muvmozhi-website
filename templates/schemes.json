@@ -1,0 +1,86 @@
+[
+  {
+    "id": "S1",
+    "name": "PM Kisan Samman Nidhi",
+    "description": "Financial support to small and marginal farmers.",
+    "target_audience": "Farmers",
+    "criteria": {
+      "occupation": ["Farmer", "Agriculture"],
+      "max_income": 500000,
+      "state": ["All"],
+      "gender": ["Male", "Female", "Other"]
+    },
+    "documents": ["Aadhaar Card", "Land holding documents", "Bank Passbook"],
+    "benefits": "₹6,000 per year in three equal installments."
+  },
+  {
+    "id": "S2",
+    "name": "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme (Pudhumai Penn)",
+    "description": "Financial assistance to girl students for higher education.",
+    "target_audience": "Girl Students in Tamil Nadu",
+    "criteria": {
+      "occupation": ["Student"],
+      "state": ["Tamil Nadu", "TN"],
+      "gender": ["Female"],
+      "education": ["12th Pass", "College Student", "Undergraduate"]
+    },
+    "documents": ["Aadhaar Card", "10th/12th Marksheet", "Bank Passbook", "Transfer Certificate from Govt School"],
+    "benefits": "₹1,000 per month until completion of degree/diploma."
+  },
+  {
+    "id": "S3",
+    "name": "Stand-Up India Scheme",
+    "description": "Facilitates bank loans for setting up greenfield enterprises.",
+    "target_audience": "SC/ST and Women Entrepreneurs",
+    "criteria": {
+      "occupation": ["Entrepreneur", "Business", "Self Employed"],
+      "gender": ["Female"],
+      "caste": ["SC", "ST", "General", "OBC"],
+      "state": ["All"]
+    },
+    "documents": ["Aadhaar Card", "PAN Card", "Business Plan", "Community Certificate (if SC/ST)"],
+    "benefits": "Bank loans between ₹10 lakh and ₹1 crore."
+  },
+  {
+    "id": "S4",
+    "name": "National Means-cum-Merit Scholarship Scheme",
+    "description": "Scholarships for meritorious students of economically weaker sections.",
+    "target_audience": "School Students",
+    "criteria": {
+      "occupation": ["Student"],
+      "max_income": 350000,
+      "education": ["8th Pass", "9th Standard", "10th Standard", "11th Standard", "12th Standard"],
+      "state": ["All"]
+    },
+    "documents": ["Aadhaar Card", "Income Certificate", "Previous Year Marksheet", "Bank Passbook"],
+    "benefits": "₹12,000 per annum (₹1000 per month)."
+  },
+  {
+    "id": "S5",
+    "name": "Pradhan Mantri Shram Yogi Maandhan (PM-SYM)",
+    "description": "Pension scheme for unorganised workers.",
+    "target_audience": "Unorganised Workers",
+    "criteria": {
+      "occupation": ["Laborer", "Street Vendor", "Domestic Worker", "Construction Worker", "Unorganised Worker"],
+      "max_income": 180000,
+      "min_age": 18,
+      "max_age": 40,
+      "state": ["All"]
+    },
+    "documents": ["Aadhaar Card", "Savings Bank Account / Jan Dhan Account Details"],
+    "benefits": "Assured monthly pension of ₹3000 after attaining age 60."
+  },
+  {
+    "id": "S6",
+    "name": "Chief Minister's Comprehensive Health Insurance Scheme",
+    "description": "Provides quality health care to eligible persons through empanelled hospitals.",
+    "target_audience": "Low Income Families in Tamil Nadu",
+    "criteria": {
+      "max_income": 120000,
+      "state": ["Tamil Nadu", "TN"],
+      "gender": ["Male", "Female", "Other"]
+    },
+    "documents": ["Ration Card", "Income Certificate", "Aadhaar Card"],
+    "benefits": "Health insurance coverage up to ₹5 lakh per family per year."
+  }
+]
